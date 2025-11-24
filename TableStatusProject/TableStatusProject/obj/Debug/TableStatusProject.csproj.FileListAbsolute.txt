@@ -1,0 +1,14 @@
+D:\TableStatusProject\TableStatusProject\bin\Debug\TableStatusProject.exe.config
+D:\TableStatusProject\TableStatusProject\bin\Debug\TableStatusProject.exe
+D:\TableStatusProject\TableStatusProject\bin\Debug\TableStatusProject.pdb
+D:\TableStatusProject\TableStatusProject\bin\Debug\EntityFramework.dll
+D:\TableStatusProject\TableStatusProject\bin\Debug\EntityFramework.xml
+D:\TableStatusProject\TableStatusProject\obj\Debug\TableStatusProject.csproj.AssemblyReference.cache
+D:\TableStatusProject\TableStatusProject\obj\Debug\TableStatusProject.Form1.resources
+D:\TableStatusProject\TableStatusProject\obj\Debug\TableStatusProject.Properties.Resources.resources
+D:\TableStatusProject\TableStatusProject\obj\Debug\TableStatusProject.csproj.GenerateResource.cache
+D:\TableStatusProject\TableStatusProject\obj\Debug\TableStatusProject.csproj.CoreCompileInputs.cache
+D:\TableStatusProject\TableStatusProject\obj\Debug\TableSta.F2A6CA0B.Up2Date
+D:\TableStatusProject\TableStatusProject\obj\Debug\TableStatusProject.exe
+D:\TableStatusProject\TableStatusProject\obj\Debug\TableStatusProject.pdb
+D:\TableStatusProject\TableStatusProject\obj\Debug\TableStatusProject.exe.config
